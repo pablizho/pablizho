@@ -57,10 +57,6 @@ Titles I tested through release and live operation:
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=pablizho&show_icons=true&hide_border=true&theme=tokyonight&hide_title=true" height="150" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pablizho&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="150" alt="Top languages">
-</p>
 
 ## Contact
 
