@@ -1,52 +1,61 @@
-<h1 align="center">Pavel — AI-assisted developer</h1>
+<h1 align="center">Pavel</h1>
 
 <p align="center">
-  <b>Playable ads, web apps, automation bots, game prototypes — built and shipped, not left half-done.</b><br>
-  JavaScript / TypeScript · Three.js · Python · C# / Unity · Lua
+  <b>QA Engineer · Mobile Games</b><br>
+  Five years breaking mobile games so players don't have to — and the tools I wrote to do it faster.
 </p>
 
 <p align="center">
-  <a href="https://pablizho.github.io"><img src="https://img.shields.io/badge/Portfolio-live-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:pavelsmirnov98@gmail.com"><img src="https://img.shields.io/badge/Email-contact-1f2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to%20work-yes-22c55e?style=for-the-badge" alt="Open to work">
+  <a href="https://pablizho.github.io"><img src="https://img.shields.io/badge/Portfolio-live-40d99b?style=for-the-badge&logo=github&logoColor=0a0c10" alt="Portfolio"></a>
+  <a href="mailto:pavelsmirnov98@gmail.com"><img src="https://img.shields.io/badge/Email-contact-1b222e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open%20to%20offers-yes-5eb3ff?style=for-the-badge" alt="Open to offers">
 </p>
 
 ---
 
 ## What I do
 
-My main line of work is **playable ads** — small interactive 3D pieces that have to load fast, run on a
-weak phone and ship as a single file. Around that I work **AI-assisted end to end**, so the stack is a tool
-rather than an identity: a React front end, a Python automation bot, a Unity prototype or a Lua mod all get
-built and get running. Below is the actual proof, not a list of buzzwords.
+I test mobile games — hyper-casual, hybrid-casual and tower defense, on Android and iOS, mostly Unity builds. Five years, six studios, 10+ releases. Test documentation, regression and exploratory passes, analytics verification, store releases, log capture, Appium automation.
+
+The repositories below are mostly **tools I built for my own testing work**, because a day of the job was slower than it needed to be. They are real, they are used, and each one has a README that says honestly what is still wrong with it.
+
+## Tools I built for the job
+
+| | Project | Stack | What it solves |
+|---|---|---|---|
+| 🤖 | **[adb-bot](https://github.com/pablizho/adb-bot)** | Python, OpenCV, PyAV | Record an Android test path once, replay it on any device. Failed steps auto-dump a screenshot and the step definition — a bug-report attachment that assembles itself. |
+| 🎬 | **[screen-recorder](https://github.com/pablizho/screen-recorder)** | Python, Win32 GDI, FFmpeg | Screen capture that **burns the real cursor into the frame**, because Windows capture APIs leave it out and a bug video without a visible click is a mystery, not evidence. |
+| 📦 | **[video-compressor](https://github.com/pablizho/video-compressor)** | Batch, FFmpeg | Batch-compresses a folder of recordings so they fit in a ticket. Hardware encoding detected by actually probing NVENC / AMF / QSV, not by reading a GPU name. |
+
+## Games and gamedev
 
 | | Project | Stack | What it is |
 |---|---|---|---|
-| 💧 | **[Water Power — playable ad](https://pablizho.github.io/#projects)** | JavaScript, Three.js, Vite | Interactive 3D playable: idle hydro-station builder. One self-contained HTML file — 3D scene, audio and UI bundled in, zero external requests. **[Play it in the browser](https://pablizho.github.io/projects/water-power/)** |
-| 🌐 | **[Portfolio site](https://github.com/pablizho/pablizho.github.io)** | TypeScript, HTML/CSS | Live showcase — pulls my repos from the GitHub API and runs HTML projects in-page |
-| 🎮 | **[game-developer-portfolio-website](https://github.com/pablizho/game-developer-portfolio-website)** | TypeScript | Game-dev portfolio front end: components, routing, responsive layout |
-| 🤖 | **[adb-bot](https://github.com/pablizho/adb-bot)** | Python, ADB | Android automation over ADB — scripted device control and screen-based actions |
-| 🕹 | **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | Python, sockets | Networked multiplayer game: client/server, state sync |
-| ⚙️ | **[Sorting-belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | Unity mechanic prototype — conveyor sorting logic |
-| 🛠 | **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | Full cheat/debug panel mod for Factorio 2.0 (Ctrl+F9) |
-| 🎬 | **[screen-recorder](https://github.com/pablizho/screen-recorder)** | Python | Desktop screen recorder with a simple UI |
-| 📦 | **[video-compressor](https://github.com/pablizho/video-compressor)** | Batch, FFmpeg | One-click batch video compression pipeline |
-| 🎵 | **[Player](https://pablizho.github.io/Player/)** | HTML/CSS/JS | Custom media player UI — [live demo](https://pablizho.github.io/Player/) |
+| 💧 | **[Water Power — playable ad](https://pablizho.github.io/#projects)** | JS, Three.js, Vite | Interactive 3D playable in a single self-contained HTML file. Boot screen painted before the bundle finishes parsing. **[Play it in the browser](https://pablizho.github.io/projects/water-power/)** — it advertises a game I tested. |
+| 🛠 | **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | 60+ cheats behind a GUI instead of console commands, where every tooltip is the API call the button runs. |
+| ⚙️ | **[Sorting Belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | 2D score-attack prototype. Difficulty is two lerps; correctness is decoupled from geometry entirely. |
+| 🎲 | **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | FastAPI, PostgreSQL, WebSocket | Dice game with accounts, rooms and live updates. Learning project — its security and economy bugs are documented in the README rather than hidden. |
+
+## Shipped
+
+Titles I tested through release and live operation:
+
+**[Oilman Tycoon](https://play.google.com/store/apps/details?id=com.lilacwoodgames.oilman)** · **[Magic Woods](https://play.google.com/store/apps/details?id=by.hitbox.magicwoods)** · **[To The Moon](https://play.google.com/store/apps/details?id=com.norwichsidegames.tothemoon)** · **[Water Power](https://play.google.com/store/apps/details?id=com.mountaincreekgames.waterpower)** · **[Tower Legends](https://play.google.com/store/apps/details?id=com.stereo7games.tl)** · **[Puzzle RPG](https://play.google.com/store/apps/details?id=com.finiki.ac.puzzlerpg)**
 
 ## Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Appium](https://img.shields.io/badge/Appium-662D91?style=flat-square&logo=appium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Charles](https://img.shields.io/badge/Charles-proxy-9d8cff?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Claude](https://img.shields.io/badge/AI--assisted%20dev-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=pablizho&show_icons=true&hide_border=true&theme=tokyonight&hide_title=true" height="150" alt="GitHub stats">
@@ -57,7 +66,7 @@ built and get running. Below is the actual proof, not a list of buzzwords.
 
 📬 **pavelsmirnov98@gmail.com** · 🌐 **[pablizho.github.io](https://pablizho.github.io)**
 
-Open to playable-ads, frontend and junior/middle developer roles, including AI-assisted ("vibe coding") positions — remote or relocation.
+Open to QA roles in games and product — remote or relocation. Test assignments welcome.
 
 ---
 
@@ -68,28 +77,35 @@ Open to playable-ads, frontend and junior/middle developer roles, including AI-a
 
 ### Чем занимаюсь
 
-Основное направление — **playable-реклама**: небольшие интерактивные 3D-штуки, которые обязаны быстро
-грузиться, работать на слабом телефоне и собираться в один файл. Вокруг этого работаю **с ИИ, от постановки
-задачи до рабочего продукта**, поэтому стек — инструмент, а не идентичность: фронт на React, Python-бот,
-прототип на Unity или мод на Lua — соберу и доведу до запуска. Ниже — реальные проекты, а не модные слова.
+Тестирую мобильные игры — hyper-casual, hybrid-casual и tower defense, на Android и iOS, в основном сборки на Unity. Пять лет, шесть студий, 10+ релизов. Тестовая документация, регресс и исследовательское тестирование, проверка аналитики, релизы в сторы, сбор логов, автоматизация на Appium.
+
+Репозитории ниже — в основном **инструменты, которые я написал себе под работу**, потому что рабочий день шёл медленнее, чем мог бы. Они настоящие, ими пользуются, и в README каждого честно написано, что в нём до сих пор не так.
+
+### Инструменты под работу
+
+| | Проект | Стек | Что решает |
+|---|---|---|---|
+| 🤖 | **[adb-bot](https://github.com/pablizho/adb-bot)** | Python, OpenCV, PyAV | Один раз записать проход теста на Android — воспроизводить на любом устройстве. При падении шага скриншот и описание шага сохраняются сами: вложение к баг-репорту собирается автоматически. |
+| 🎬 | **[screen-recorder](https://github.com/pablizho/screen-recorder)** | Python, Win32 GDI, FFmpeg | Запись экрана, которая **вжигает в кадр настоящий курсор**, потому что API захвата под Windows его не отдают, а видео без видимого клика — это загадка, а не доказательство. |
+| 📦 | **[video-compressor](https://github.com/pablizho/video-compressor)** | Batch, FFmpeg | Пакетно сжимает папку записей, чтобы они влезали в тикет. Видеокарта определяется реальной пробой NVENC / AMF / QSV, а не чтением названия GPU. |
+
+### Игры и геймдев
 
 | | Проект | Стек | Что это |
 |---|---|---|---|
-| 💧 | **[Water Power — playable-реклама](https://pablizho.github.io/#projects)** | JavaScript, Three.js, Vite | Интерактивный 3D playable: idle-билдер гидростанций. Один автономный HTML — 3D-сцена, звук и интерфейс внутри, ноль внешних запросов. **[Поиграть в браузере](https://pablizho.github.io/projects/water-power/)** |
-| 🌐 | **[Сайт-портфолио](https://github.com/pablizho/pablizho.github.io)** | TypeScript, HTML/CSS | Живая витрина: подтягивает репозитории через GitHub API и запускает HTML-проекты прямо на странице |
-| 🎮 | **[game-developer-portfolio-website](https://github.com/pablizho/game-developer-portfolio-website)** | TypeScript | Фронтенд портфолио геймдев-направления: компоненты, роутинг, адаптив |
-| 🤖 | **[adb-bot](https://github.com/pablizho/adb-bot)** | Python, ADB | Автоматизация Android через ADB — скриптовое управление устройством |
-| 🕹 | **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | Python, сокеты | Сетевая многопользовательская игра: клиент/сервер, синхронизация состояния |
-| ⚙️ | **[Sorting-belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | Прототип механики на Unity — конвейер сортировки |
-| 🛠 | **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | Полная панель читов/отладки для Factorio 2.0 (Ctrl+F9) |
-| 🎬 | **[screen-recorder](https://github.com/pablizho/screen-recorder)** | Python | Запись экрана с простым интерфейсом |
-| 📦 | **[video-compressor](https://github.com/pablizho/video-compressor)** | Batch, FFmpeg | Пакетное сжатие видео в один клик |
-| 🎵 | **[Player](https://pablizho.github.io/Player/)** | HTML/CSS/JS | Кастомный медиаплеер — [живое демо](https://pablizho.github.io/Player/) |
+| 💧 | **[Water Power — playable-реклама](https://pablizho.github.io/#projects)** | JS, Three.js, Vite | Интерактивный 3D-playable в одном автономном HTML. Загрузчик рисуется раньше, чем допарсится бандл. **[Поиграть в браузере](https://pablizho.github.io/projects/water-power/)** — он рекламирует игру, которую я тестировал. |
+| 🛠 | **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | 60+ читов за интерфейсом вместо консольных команд, причём тултип каждой кнопки — это вызов API, который она выполняет. |
+| ⚙️ | **[Sorting Belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | Прототип 2D-аркады. Сложность — два лерпа, правильность сортировки полностью оторвана от геометрии. |
+| 🎲 | **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | FastAPI, PostgreSQL, WebSocket | Кости с аккаунтами, комнатами и живыми обновлениями. Учебный проект — дыры в безопасности и баги экономики описаны в README, а не спрятаны. |
+
+### Игры в релизе
+
+Проекты, которые я тестировал до релиза и на живой эксплуатации: **Oilman Tycoon** · **Magic Woods** · **To The Moon** · **Water Power** · **Tower Legends** · **Puzzle RPG**.
 
 ### Контакты
 
 📬 **pavelsmirnov98@gmail.com** · 🌐 **[pablizho.github.io](https://pablizho.github.io)**
 
-Открыт к позициям в playable-рекламе, фронтенде и junior/middle разработке, включая вакансии AI-assisted / «вайбкодинг» — удалённо или с релокацией.
+Открыт к позициям в игровом и продуктовом QA — удалённо или с релокацией. Тестовое задание — не проблема.
 
 </details>
