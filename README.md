@@ -31,7 +31,8 @@ The repositories below are mostly **tools I built for my own testing work**, bec
 
 | | Project | Stack | What it is |
 |---|---|---|---|
-| 💧 | **[Water Power — playable ad](https://pablizho.github.io/#projects)** | JS, Three.js, Vite | Interactive 3D playable in a single self-contained HTML file. Boot screen painted before the bundle finishes parsing. **[Play it in the browser](https://pablizho.github.io/projects/water-power/)** — it advertises a game I tested. |
+| 💧 | **[Water Power — playable ad](https://pablizho.github.io/#playable)** | JS, Three.js, Vite | Interactive 3D playable in a single self-contained HTML file. Boot screen painted before the bundle finishes parsing. **[Play it in the browser](https://pablizho.github.io/projects/water-power/)** — it advertises a game I tested. |
+| 🚀 | **[Moon Pioneer — playable ad](https://pablizho.github.io/#playable)** | JS, Three.js, Vite | Level 1 of the game as a 3D playable: rocket landing, oil pump, plastic plant, lab and takeoff — models, prices and economy taken from the original. One self-extracting HTML file, about 1 MB. **[Play it in the browser](https://pablizho.github.io/projects/moon-pioneer/)** — another game I tested. |
 | 🛠 | **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | 60+ cheats behind a GUI instead of console commands, where every tooltip is the API call the button runs. |
 | ⚙️ | **[Sorting Belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | 2D score-attack prototype. Difficulty is two lerps; correctness is decoupled from geometry entirely. |
 | 🎲 | **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | FastAPI, PostgreSQL, WebSocket | Dice game with accounts, rooms and live updates. Learning project — its security and economy bugs are documented in the README rather than hidden. |
@@ -89,7 +90,8 @@ Open to QA roles in games and product — remote or relocation. Test assignments
 
 | | Проект | Стек | Что это |
 |---|---|---|---|
-| 💧 | **[Water Power — playable-реклама](https://pablizho.github.io/#projects)** | JS, Three.js, Vite | Интерактивный 3D-playable в одном автономном HTML. Загрузчик рисуется раньше, чем допарсится бандл. **[Поиграть в браузере](https://pablizho.github.io/projects/water-power/)** — он рекламирует игру, которую я тестировал. |
+| 💧 | **[Water Power — playable-реклама](https://pablizho.github.io/#playable)** | JS, Three.js, Vite | Интерактивный 3D-playable в одном автономном HTML. Загрузчик рисуется раньше, чем допарсится бандл. **[Поиграть в браузере](https://pablizho.github.io/projects/water-power/)** — он рекламирует игру, которую я тестировал. |
+| 🚀 | **[Moon Pioneer — playable-реклама](https://pablizho.github.io/#playable)** | JS, Three.js, Vite | Первый уровень игры в виде 3D-playable: посадка ракеты, нефтекачка, завод пластика, лаборатория и взлёт — модели, цены и экономика взяты из оригинала. Один самораспаковывающийся HTML, около 1 МБ. **[Поиграть в браузере](https://pablizho.github.io/projects/moon-pioneer/)** — ещё одна игра, которую я тестировал. |
 | 🛠 | **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | 60+ читов за интерфейсом вместо консольных команд, причём тултип каждой кнопки — это вызов API, который она выполняет. |
 | ⚙️ | **[Sorting Belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | Прототип 2D-аркады. Сложность — два лерпа, правильность сортировки полностью оторвана от геометрии. |
 | 🎲 | **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | FastAPI, PostgreSQL, WebSocket | Кости с аккаунтами, комнатами и живыми обновлениями. Учебный проект — дыры в безопасности и баги экономики описаны в README, а не спрятаны. |
