@@ -2,11 +2,12 @@
 
 <p align="center">
   <b>QA Engineer · Mobile Games</b><br>
-  Five years breaking mobile games so players don't have to — and the tools I wrote to do it faster.
+  Testing mobile games since 2021. Below are the tools I wrote for the job and playable ads for games I tested.
 </p>
 
 <p align="center">
   <a href="https://pablizho.github.io"><img src="https://img.shields.io/badge/Portfolio-live-40d99b?style=for-the-badge&logo=github&logoColor=0a0c10" alt="Portfolio"></a>
+  <a href="https://t.me/Zogang"><img src="https://img.shields.io/badge/Telegram-@Zogang-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:pavelsmirnov98@gmail.com"><img src="https://img.shields.io/badge/Email-contact-1b222e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Open%20to%20offers-yes-5eb3ff?style=for-the-badge" alt="Open to offers">
 </p>
@@ -15,33 +16,46 @@
 
 ## What I do
 
-I test mobile games — hyper-casual, hybrid-casual and tower defense, on Android and iOS, mostly Unity builds. Five years, six studios, 10+ releases. Test documentation, regression and exploratory passes, analytics verification, store releases, log capture, Appium automation.
+I test mobile games — hyper-casual, hybrid-casual and tower defense, on Android and iOS, mostly Unity builds. Since 2021 at Stereo 7, Playphoria and Finiki Games, 10+ releases. Test documentation, regression and exploratory passes, client-server checks, analytics verification, store releases, log capture, Appium automation.
 
-The repositories below are mostly **tools I built for my own testing work**, because a day of the job was slower than it needed to be. They are real, they are used, and each one has a README that says honestly what is still wrong with it.
+## Playable ads
+
+Two three.js playables for games I tested. Each is one self-contained HTML file with no network requests. Click a picture to play in the browser.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://pablizho.github.io/projects/water-power/"><img src="https://pablizho.github.io/Image/playable-water-power.jpg" width="240" alt="Water Power playable"></a><br>
+      <b>Water Power</b><br>
+      <sub>Build water wheels, widen the river, put up a dam. Day and night.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://pablizho.github.io/projects/moon-pioneer/"><img src="https://pablizho.github.io/Image/playable-moon-pioneer.jpg" width="240" alt="Moon Pioneer playable"></a><br>
+      <b>Moon Pioneer</b><br>
+      <sub>Level 1 of the game: landing, oil pump, plastic plant, lab and takeoff, with the original's models and prices.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Tools I built for the job
 
-| | Project | Stack | What it solves |
-|---|---|---|---|
-| 🤖 | **[adb-bot](https://github.com/pablizho/adb-bot)** | Python, OpenCV, PyAV | Record an Android test path once, replay it on any device. Failed steps auto-dump a screenshot and the step definition — a bug-report attachment that assembles itself. |
-| 🎬 | **[screen-recorder](https://github.com/pablizho/screen-recorder)** | Python, Win32 GDI, FFmpeg | Screen capture that **burns the real cursor into the frame**, because Windows capture APIs leave it out and a bug video without a visible click is a mystery, not evidence. |
-| 📦 | **[video-compressor](https://github.com/pablizho/video-compressor)** | Batch, FFmpeg | Batch-compresses a folder of recordings so they fit in a ticket. Hardware encoding detected by actually probing NVENC / AMF / QSV, not by reading a GPU name. |
+| Project | Stack | What it solves |
+|---|---|---|
+| **[adb-bot](https://github.com/pablizho/adb-bot)** | Python, OpenCV, PyAV | Record an Android test path once, replay it on any device. A failed step saves a screenshot and the step definition — a ready bug-report attachment. |
+| **[screen-recorder](https://github.com/pablizho/screen-recorder)** | Python, Win32 GDI, FFmpeg | Screen capture with the real cursor in the frame. Windows capture leaves it out, and a bug video without a visible click proves little. |
+| **[video-compressor](https://github.com/pablizho/video-compressor)** | Batch, FFmpeg | Batch-compresses a folder of recordings so they fit in a ticket. Hardware encoding (NVENC / AMF / QSV) is found by probing, not by reading the GPU name. |
 
-## Games and gamedev
+## Other projects
 
-| | Project | Stack | What it is |
-|---|---|---|---|
-| 💧 | **[Water Power — playable ad](https://pablizho.github.io/#playable)** | JS, Three.js, Vite | Interactive 3D playable in a single self-contained HTML file. Boot screen painted before the bundle finishes parsing. **[Play it in the browser](https://pablizho.github.io/projects/water-power/)** — it advertises a game I tested. |
-| 🚀 | **[Moon Pioneer — playable ad](https://pablizho.github.io/#playable)** | JS, Three.js, Vite | Level 1 of the game as a 3D playable: rocket landing, oil pump, plastic plant, lab and takeoff — models, prices and economy taken from the original. One self-extracting HTML file, about 1 MB. **[Play it in the browser](https://pablizho.github.io/projects/moon-pioneer/)** — another game I tested. |
-| 🛠 | **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | 60+ cheats behind a GUI instead of console commands, where every tooltip is the API call the button runs. |
-| ⚙️ | **[Sorting Belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | 2D score-attack prototype. Difficulty is two lerps; correctness is decoupled from geometry entirely. |
-| 🎲 | **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | FastAPI, PostgreSQL, WebSocket | Dice game with accounts, rooms and live updates. Learning project — its security and economy bugs are documented in the README rather than hidden. |
+| Project | Stack | What it is |
+|---|---|---|
+| **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | 60+ cheats behind a GUI instead of console commands; each tooltip is the API call the button runs. |
+| **[Sorting Belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | 2D arcade prototype: sort rubbish off a conveyor in 60-second rounds. |
+| **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | FastAPI, PostgreSQL, WebSocket | Dice game with accounts, rooms and live updates. A learning project; its known bugs are listed in the README. |
 
-## Shipped
+## Games I tested
 
-Titles I tested through release and live operation:
-
-**[Oilman Tycoon](https://play.google.com/store/apps/details?id=com.lilacwoodgames.oilman)** · **[Magic Woods](https://play.google.com/store/apps/details?id=by.hitbox.magicwoods)** · **[To The Moon](https://play.google.com/store/apps/details?id=com.norwichsidegames.tothemoon)** · **[Water Power](https://play.google.com/store/apps/details?id=com.mountaincreekgames.waterpower)** · **[Tower Legends](https://play.google.com/store/apps/details?id=com.stereo7games.tl)** · **[Puzzle RPG](https://play.google.com/store/apps/details?id=com.finiki.ac.puzzlerpg)**
+[Moon Pioneer](https://play.google.com/store/apps/details?id=com.norwichsidegames.tothemoon) · [Oilman](https://play.google.com/store/apps/details?id=com.lilacwoodgames.oilman) · [Idle Lumberjack 2](https://play.google.com/store/apps/details?id=by.hitbox.magicwoods) · [Beekeeper](https://play.google.com/store/apps/details?id=com.redflowersgames.beekeeper) · [Water Power](https://play.google.com/store/apps/details?id=com.mountaincreekgames.waterpower) · [Camp Defense](https://play.google.com/store/apps/details?id=com.stereo7games.tl) · [PuzzlerPG](https://play.google.com/store/apps/details?id=com.finiki.ac.puzzlerpg)
 
 ## Stack
 
@@ -58,51 +72,50 @@ Titles I tested through release and live operation:
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-
 ## Contact
 
-📬 **pavelsmirnov98@gmail.com** · 🌐 **[pablizho.github.io](https://pablizho.github.io)**
+Telegram **[@Zogang](https://t.me/Zogang)** · **pavelsmirnov98@gmail.com** · **[pablizho.github.io](https://pablizho.github.io)**
 
 Open to QA roles in games and product — remote or relocation. Test assignments welcome.
 
 ---
 
 <details>
-<summary><b>🇷🇺 По-русски</b></summary>
+<summary><b>По-русски</b></summary>
 
 <br>
 
 ### Чем занимаюсь
 
-Тестирую мобильные игры — hyper-casual, hybrid-casual и tower defense, на Android и iOS, в основном сборки на Unity. Пять лет, шесть студий, 10+ релизов. Тестовая документация, регресс и исследовательское тестирование, проверка аналитики, релизы в сторы, сбор логов, автоматизация на Appium.
+Тестирую мобильные игры — hyper-casual, hybrid-casual и tower defense, на Android и iOS, в основном сборки на Unity. С 2021 года в Stereo 7, Playphoria и Finiki Games, 10+ релизов. Тестовая документация, регресс и исследовательское тестирование, клиент-серверные проверки, проверка аналитики, релизы в сторы, сбор логов, автоматизация на Appium.
 
-Репозитории ниже — в основном **инструменты, которые я написал себе под работу**, потому что рабочий день шёл медленнее, чем мог бы. Они настоящие, ими пользуются, и в README каждого честно написано, что в нём до сих пор не так.
+### Playable-реклама
+
+Два playable на three.js для игр, которые я тестировал. Каждый — один автономный HTML без сетевых запросов. Поиграть в браузере: **[Water Power](https://pablizho.github.io/projects/water-power/)** · **[Moon Pioneer](https://pablizho.github.io/projects/moon-pioneer/)**.
 
 ### Инструменты под работу
 
-| | Проект | Стек | Что решает |
-|---|---|---|---|
-| 🤖 | **[adb-bot](https://github.com/pablizho/adb-bot)** | Python, OpenCV, PyAV | Один раз записать проход теста на Android — воспроизводить на любом устройстве. При падении шага скриншот и описание шага сохраняются сами: вложение к баг-репорту собирается автоматически. |
-| 🎬 | **[screen-recorder](https://github.com/pablizho/screen-recorder)** | Python, Win32 GDI, FFmpeg | Запись экрана, которая **вжигает в кадр настоящий курсор**, потому что API захвата под Windows его не отдают, а видео без видимого клика — это загадка, а не доказательство. |
-| 📦 | **[video-compressor](https://github.com/pablizho/video-compressor)** | Batch, FFmpeg | Пакетно сжимает папку записей, чтобы они влезали в тикет. Видеокарта определяется реальной пробой NVENC / AMF / QSV, а не чтением названия GPU. |
+| Проект | Стек | Что решает |
+|---|---|---|
+| **[adb-bot](https://github.com/pablizho/adb-bot)** | Python, OpenCV, PyAV | Один раз записать проход теста на Android — воспроизводить на любом устройстве. При падении шага скриншот и описание шага сохраняются сами — готовое вложение к баг-репорту. |
+| **[screen-recorder](https://github.com/pablizho/screen-recorder)** | Python, Win32 GDI, FFmpeg | Запись экрана с настоящим курсором в кадре. Захват Windows его не пишет, а видео бага без видимого клика мало что доказывает. |
+| **[video-compressor](https://github.com/pablizho/video-compressor)** | Batch, FFmpeg | Пакетно сжимает папку записей, чтобы они влезали в тикет. Аппаратное кодирование (NVENC / AMF / QSV) определяется пробой, а не по названию видеокарты. |
 
-### Игры и геймдев
+### Другие проекты
 
-| | Проект | Стек | Что это |
-|---|---|---|---|
-| 💧 | **[Water Power — playable-реклама](https://pablizho.github.io/#playable)** | JS, Three.js, Vite | Интерактивный 3D-playable в одном автономном HTML. Загрузчик рисуется раньше, чем допарсится бандл. **[Поиграть в браузере](https://pablizho.github.io/projects/water-power/)** — он рекламирует игру, которую я тестировал. |
-| 🚀 | **[Moon Pioneer — playable-реклама](https://pablizho.github.io/#playable)** | JS, Three.js, Vite | Первый уровень игры в виде 3D-playable: посадка ракеты, нефтекачка, завод пластика, лаборатория и взлёт — модели, цены и экономика взяты из оригинала. Один самораспаковывающийся HTML, около 1 МБ. **[Поиграть в браузере](https://pablizho.github.io/projects/moon-pioneer/)** — ещё одна игра, которую я тестировал. |
-| 🛠 | **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | 60+ читов за интерфейсом вместо консольных команд, причём тултип каждой кнопки — это вызов API, который она выполняет. |
-| ⚙️ | **[Sorting Belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | Прототип 2D-аркады. Сложность — два лерпа, правильность сортировки полностью оторвана от геометрии. |
-| 🎲 | **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | FastAPI, PostgreSQL, WebSocket | Кости с аккаунтами, комнатами и живыми обновлениями. Учебный проект — дыры в безопасности и баги экономики описаны в README, а не спрятаны. |
+| Проект | Стек | Что это |
+|---|---|---|
+| **[factorio-cheat-panel](https://github.com/pablizho/factorio-cheat-panel)** | Lua | 60+ читов в интерфейсе вместо консольных команд; в подсказке каждой кнопки — вызов API, который она выполняет. |
+| **[Sorting Belt](https://github.com/pablizho/Sorting-belt)** | C#, Unity | Прототип 2D-аркады: сортировка мусора с конвейера, раунды по 60 секунд. |
+| **[multiplayer-game](https://github.com/pablizho/multiplayer-game)** | FastAPI, PostgreSQL, WebSocket | Кости с аккаунтами, комнатами и живыми обновлениями. Учебный проект, известные баги описаны в README. |
 
-### Игры в релизе
+### Игры, которые я тестировал
 
-Проекты, которые я тестировал до релиза и на живой эксплуатации: **Oilman Tycoon** · **Magic Woods** · **To The Moon** · **Water Power** · **Tower Legends** · **Puzzle RPG**.
+Moon Pioneer · Oilman · Idle Lumberjack 2 · Beekeeper · Water Power · Camp Defense · PuzzlerPG
 
 ### Контакты
 
-📬 **pavelsmirnov98@gmail.com** · 🌐 **[pablizho.github.io](https://pablizho.github.io)**
+Telegram **[@Zogang](https://t.me/Zogang)** · **pavelsmirnov98@gmail.com** · **[pablizho.github.io](https://pablizho.github.io)**
 
 Открыт к позициям в игровом и продуктовом QA — удалённо или с релокацией. Тестовое задание — не проблема.
 
