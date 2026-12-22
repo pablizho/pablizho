@@ -20,19 +20,24 @@ I test mobile games — hyper-casual, hybrid-casual and tower defense, on Androi
 
 ## Playable ads
 
-Two three.js playables for games I tested. Each is one self-contained HTML file with no network requests. Click a picture to play in the browser.
+Playables in three.js for three games I tested. Each is one self-contained HTML file under 1 MB with no network requests. Click a picture to play in the browser.
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://pablizho.github.io/projects/water-power/"><img src="https://pablizho.github.io/Image/playable-water-power.jpg" width="240" alt="Water Power playable"></a><br>
+    <td align="center" width="33%">
+      <a href="https://pablizho.github.io/projects/water-power/"><img src="https://pablizho.github.io/Image/playable-water-power.jpg" width="220" alt="Water Power playable"></a><br>
       <b>Water Power</b><br>
-      <sub>Build water wheels, widen the river, put up a dam. Day and night.</sub>
+      <sub>Build water wheels, widen the river, put up a dam and watch the town grow. There is also a <a href="https://pablizho.github.io/projects/water-power-night/">night version</a>.</sub>
     </td>
-    <td align="center" width="50%">
-      <a href="https://pablizho.github.io/projects/moon-pioneer/"><img src="https://pablizho.github.io/Image/playable-moon-pioneer.jpg" width="240" alt="Moon Pioneer playable"></a><br>
+    <td align="center" width="33%">
+      <a href="https://pablizho.github.io/projects/moon-pioneer/"><img src="https://pablizho.github.io/Image/playable-moon-pioneer.jpg" width="220" alt="Moon Pioneer playable"></a><br>
       <b>Moon Pioneer</b><br>
       <sub>Level 1 of the game: landing, oil pump, plastic plant, lab and takeoff, with the original's models and prices.</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://pablizho.github.io/projects/oil-miner/"><img src="https://pablizho.github.io/Image/playable-oil-miner.jpg" width="220" alt="Oil Miner playable"></a><br>
+      <b>Oil Miner</b><br>
+      <sub>Level 1 of Oilman: down the mine with a pick, crystals, oil pumps, upgrades and the boat out.</sub>
     </td>
   </tr>
 </table>
@@ -91,7 +96,7 @@ Open to QA roles in games and product — remote or relocation. Test assignments
 
 ### Playable-реклама
 
-Два playable на three.js для игр, которые я тестировал. Каждый — один автономный HTML без сетевых запросов. Поиграть в браузере: **[Water Power](https://pablizho.github.io/projects/water-power/)** · **[Moon Pioneer](https://pablizho.github.io/projects/moon-pioneer/)**.
+Три playable на three.js для игр, которые я тестировал. Каждый — один автономный HTML до 1 МБ без сетевых запросов. Поиграть в браузере: **[Water Power](https://pablizho.github.io/projects/water-power/)** ([ночная версия](https://pablizho.github.io/projects/water-power-night/)) · **[Moon Pioneer](https://pablizho.github.io/projects/moon-pioneer/)** · **[Oil Miner](https://pablizho.github.io/projects/oil-miner/)**.
 
 ### Инструменты под работу
 
