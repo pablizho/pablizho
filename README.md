@@ -16,7 +16,14 @@
 
 ## What I do
 
-I test mobile games — hyper-casual, hybrid-casual and tower defense, on Android and iOS, mostly Unity builds. Since 2021 at Stereo 7, Playphoria and Finiki Games, 10+ releases. Test documentation, regression and exploratory passes, client-server checks, analytics verification, store releases, log capture, Appium automation.
+AI is my main tool. I understand how the things it makes work, and I check the result by measuring, not by eye.
+
+- **Playable ads and browser games.** I bring a level of a mobile game from Unity to the browser as one HTML file under 1 MB. three.js, WebGL, GLSL, Vite, Blender, MRAID.
+- **Optimisation for low-end phones.** FPS, stutters and cold start are measured on a real Redmi Note 11.
+- **Development with AI agents.** Several agents in parallel, each task with a measurable criterion, checked by a separate agent and automated tests. Claude Code, Codex, MCP, my own library of 18 skills and hooks.
+- **Video, images and sound with AI.** Ad videos for mobile games, more than 700 video generations since September 2026. Seedance, MiniMax, GPT Image, ElevenLabs.
+- **Services on open models.** Neural networks on rented GPUs: a voice interpreter that answers in the speaker's own voice. Whisper, Qwen, llama.cpp, FastAPI.
+- **Mobile game QA since 2021.** Stereo 7, Playphoria and Finiki Games, 10+ releases on Android and iOS: regression, client-server checks, analytics, store releases, log capture, Appium.
 
 ## Playable ads
 
@@ -66,6 +73,11 @@ Downloaded more than 30 million times in total.
 
 ## Stack
 
+![three.js](https://img.shields.io/badge/three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
@@ -94,7 +106,14 @@ Open to QA roles in games and product — remote or relocation. Test assignments
 
 ### Чем занимаюсь
 
-Тестирую мобильные игры — hyper-casual, hybrid-casual и tower defense, на Android и iOS, в основном сборки на Unity. С 2021 года в Stereo 7, Playphoria и Finiki Games, 10+ релизов. Тестовая документация, регресс и исследовательское тестирование, клиент-серверные проверки, проверка аналитики, релизы в сторы, сбор логов, автоматизация на Appium.
+Мой основной инструмент сейчас: нейросети. Я понимаю, как устроено то, что они делают, и проверяю результат замерами, а не на глаз.
+
+- **Playable-реклама и браузерные игры.** Переношу уровень мобильной игры из Unity в браузер, на выходе один HTML-файл до 1 МБ.
+- **Оптимизация под слабые телефоны.** FPS, рывки и холодный запуск меряю на настоящем Redmi Note 11.
+- **Разработка с ИИ-агентами.** Несколько агентов параллельно, у каждой задачи измеримый критерий, результат проверяют отдельный агент и автотесты. Своя библиотека из 18 скиллов и хуков.
+- **Видео, картинки и звук нейросетями.** Рекламные ролики для мобильных игр, больше 700 генераций видео с сентября 2026.
+- **Сервисы на открытых моделях.** Нейросети на арендованных видеокартах, например голосовой переводчик, который отвечает голосом говорящего.
+- **QA мобильных игр с 2021 года.** Stereo 7, Playphoria и Finiki Games, 10+ релизов на Android и iOS.
 
 ### Playable-реклама
 
