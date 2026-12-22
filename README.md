@@ -20,7 +20,7 @@ I test mobile games — hyper-casual, hybrid-casual and tower defense, on Androi
 
 ## Playable ads
 
-Playables in three.js for three games I tested. Each is one self-contained HTML file under 1 MB with no network requests. Click a picture to play in the browser.
+I build playable ads for Playphoria. These three are in three.js, for games I also tested. Each is one self-contained HTML file under 1 MB with no network requests. Click a picture to play in the browser.
 
 <table>
   <tr>
@@ -98,7 +98,7 @@ Open to QA roles in games and product — remote or relocation. Test assignments
 
 ### Playable-реклама
 
-Три playable на three.js для игр, которые я тестировал. Каждый — один автономный HTML до 1 МБ без сетевых запросов. Поиграть в браузере: **[Water Power](https://pablizho.github.io/projects/water-power/)** ([ночная версия](https://pablizho.github.io/projects/water-power-night/)) · **[Moon Pioneer](https://pablizho.github.io/projects/moon-pioneer/)** · **[Oil Miner](https://pablizho.github.io/projects/oil-miner/)**.
+Делаю playable-рекламу для Playphoria. Вот три playable на three.js для игр, которые я тоже тестировал. Каждый — один автономный HTML до 1 МБ без сетевых запросов. Поиграть в браузере: **[Water Power](https://pablizho.github.io/projects/water-power/)** ([ночная версия](https://pablizho.github.io/projects/water-power-night/)) · **[Moon Pioneer](https://pablizho.github.io/projects/moon-pioneer/)** · **[Oil Miner](https://pablizho.github.io/projects/oil-miner/)**.
 
 ### Инструменты под работу
 
