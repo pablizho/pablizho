@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://pablizho.github.io"><img src="https://img.shields.io/badge/Portfolio-live-40d99b?style=for-the-badge&logo=github&logoColor=0a0c10" alt="Portfolio"></a>
+  <a href="https://pablizho.github.io/?lang=en"><img src="https://img.shields.io/badge/Portfolio-live-40d99b?style=for-the-badge&logo=github&logoColor=0a0c10" alt="Portfolio"></a>
   <a href="https://t.me/Zogang"><img src="https://img.shields.io/badge/Telegram-@Zogang-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:pavelsmirnov98@gmail.com"><img src="https://img.shields.io/badge/Email-contact-1b222e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Open%20to%20offers-yes-5eb3ff?style=for-the-badge" alt="Open to offers">
@@ -37,7 +37,7 @@ Playables in three.js for three games I tested. Each is one self-contained HTML 
     <td align="center" width="33%">
       <a href="https://pablizho.github.io/projects/oil-miner/"><img src="https://pablizho.github.io/Image/playable-oil-miner.jpg" width="220" alt="Oil Miner playable"></a><br>
       <b>Oil Miner</b><br>
-      <sub>Level 1 of Oilman: down the mine with a pick, crystals, oil pumps, upgrades and the boat out.</sub>
+      <sub>Level 1 of the game: down the mine with a pick, crystals, oil pumps, upgrades and the boat out.</sub>
     </td>
   </tr>
 </table>
@@ -60,7 +60,9 @@ Playables in three.js for three games I tested. Each is one self-contained HTML 
 
 ## Games I tested
 
-[Moon Pioneer](https://play.google.com/store/apps/details?id=com.norwichsidegames.tothemoon) · [Oilman](https://play.google.com/store/apps/details?id=com.lilacwoodgames.oilman) · [Idle Lumberjack 2](https://play.google.com/store/apps/details?id=by.hitbox.magicwoods) · [Beekeeper](https://play.google.com/store/apps/details?id=com.redflowersgames.beekeeper) · [Water Power](https://play.google.com/store/apps/details?id=com.mountaincreekgames.waterpower) · [Camp Defense](https://play.google.com/store/apps/details?id=com.stereo7games.tl) · [PuzzlerPG](https://play.google.com/store/apps/details?id=com.finiki.ac.puzzlerpg)
+[Moon Pioneer](https://play.google.com/store/apps/details?id=com.norwichsidegames.tothemoon) · [Oil Miner](https://play.google.com/store/apps/details?id=com.lilacwoodgames.oilman) · [Idle Lumberjack 2](https://play.google.com/store/apps/details?id=by.hitbox.magicwoods) · [Water Power](https://play.google.com/store/apps/details?id=com.mountaincreekgames.waterpower) · [Camp Defense](https://play.google.com/store/apps/details?id=com.stereo7games.tl) · [Arcane Crystals](https://play.google.com/store/apps/details?id=com.finiki.ac.puzzlerpg) · Beekeeper (no longer on Google Play)
+
+Downloaded more than 30 million times in total.
 
 ## Stack
 
@@ -79,7 +81,7 @@ Playables in three.js for three games I tested. Each is one self-contained HTML 
 
 ## Contact
 
-Telegram **[@Zogang](https://t.me/Zogang)** · **pavelsmirnov98@gmail.com** · **[pablizho.github.io](https://pablizho.github.io)**
+Telegram **[@Zogang](https://t.me/Zogang)** · **pavelsmirnov98@gmail.com** · **[pablizho.github.io](https://pablizho.github.io/?lang=en)** · **[pablizho.itch.io](https://pablizho.itch.io)**
 
 Open to QA roles in games and product — remote or relocation. Test assignments welcome.
 
@@ -116,7 +118,7 @@ Open to QA roles in games and product — remote or relocation. Test assignments
 
 ### Игры, которые я тестировал
 
-Moon Pioneer · Oilman · Idle Lumberjack 2 · Beekeeper · Water Power · Camp Defense · PuzzlerPG
+Moon Pioneer · Oil Miner · Idle Lumberjack 2 · Water Power · Camp Defense · Arcane Crystals · Beekeeper. Вместе их скачали больше 30 миллионов раз.
 
 ### Контакты
 
